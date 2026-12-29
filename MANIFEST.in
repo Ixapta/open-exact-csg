@@ -1,0 +1,3 @@
+include LICENSE README.md
+recursive-include native *
+recursive-include blender_addon *

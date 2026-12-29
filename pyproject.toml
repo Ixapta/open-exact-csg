@@ -1,0 +1,33 @@
+[project]
+name = "open-exact-csg"
+version = "0.1.0"
+description = "Exact-construction 3D mesh booleans and iterated CSG engine in C++20 with SIMD-filtered exact predicates and quantized integer-plane octree BSP"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Ixapta" }]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: C++",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = [
+    "numpy>=2.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Ixapta/open-exact-csg"
+Repository = "https://github.com/Ixapta/open-exact-csg"
+Issues = "https://github.com/Ixapta/open-exact-csg/issues"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
